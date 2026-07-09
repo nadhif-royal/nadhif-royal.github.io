@@ -1,6 +1,6 @@
-# Nadhif Rif'at Rasendriya — Professional Portfolio
+# Nadhif Rif'at Rasendriya — Professional Digital Portfolio
 
-Welcome to the official digital portfolio of **Nadhif Rif'at Rasendriya (Royal Nadhif)**. This page serves as a comprehensive documentation of my academic journey, professional track record, organizational leadership, and the portfolio of technological innovations I have developed throughout my university studies.
+Welcome to the official digital portfolio of **Nadhif Rif'at Rasendriya**, also known professionally as **Royal Nadhif**. This repository serves as a comprehensive, SEO-optimized documentation of my academic journey, professional track record, organizational leadership, and the portfolio of technological innovations I have developed throughout my university studies.
 
 ---
 
@@ -8,13 +8,13 @@ Welcome to the official digital portfolio of **Nadhif Rif'at Rasendriya (Royal N
 
 I am a **Computer Science** undergraduate student at **Universitas Brawijaya** with a profound focus on **IT Product Management, Project Management, AI/ML, and Data Science**. I possess strong competencies in end-to-end product development life cycles, ranging from problem validation and drafting Product Requirement Documents (PRD) to backlog management, agile sprint allocation, and launching Minimum Viable Products (MVP).
 
-As a Tech Savvy Leader, I actively bridge business requirements, user interface design, and software engineering technical architecture to deliver scalable digital products that create tangible real-world impact.
+As a Tech-Savvy Leader, I actively bridge business requirements, user interface design, and software engineering technical architecture to deliver scalable digital products that create tangible real-world impact.
 
 ---
 
 ## 📊 Impact & Achievement Snapshot
 
-Based on the strategic execution metrics and validated track records in my digital portfolio, here is a summary of my key milestones:
+Based on strategic execution metrics and validated track records in my digital portfolio, here is a summary of my key milestones:
 
 * **40+ National Achievements:** Champion in various national-level Business Plan, Business Model Canvas (BMC), and digital innovation competitions.
 * **45+ Completed Projects:** Successfully delivered both academic and personal projects, predominantly serving as the Team Leader.
@@ -25,79 +25,125 @@ Based on the strategic execution metrics and validated track records in my digit
 
 ---
 
-## 💼 Professional Experience & Internships
+## 💼 Professional Experiences
 
-My detailed professional track record includes the following key roles:
+A detailed timeline of my professional career, focusing on product leadership, technical engineering, and strategic management:
 
-### 1. PT Indonesia Epson Industry — AI/ML & Computer Vision Engineer (Project Based)
-* **Period:** May 2026 – Present
-* **Key Contributions:** Architected a glare-robust industrial inspection system integrating YOLOv5 and Sensor Fusion on a Raspberry Pi 5. Developed image preprocessing pipelines using OpenCV (CLAHE) to overcome high-density occlusion challenges, achieving a verification accuracy of **99.1% mAP@0.5**.
-* **Achievements:** Won the *Best Innovation Award* (Ranked 1st out of 92 teams across 16 industrial cases) at the FILKOM UB Capstone Showcase, and the *Best Project Award* at the Case A4 Industrial Exhibition.
+### Frontliner & Student Ambassador — GenBI
+**Bank Indonesia Scholarship — KPw BI Malang** | *Jun 2026 – Present*
+* Selected as 1 of only 80 undergraduate awardees from Universitas Brawijaya based on rigorous academic, leadership, and interview evaluations.
+* Designated as an official student ambassador to drive Bank Indonesia’s regional digital literacy, economic development, and public policy socialization.
+* Empowered to actively execute Generasi Baru Indonesia (GenBI)'s 3 Core Pillars: serving as Frontliners, Agents of Change, and Future Leaders in the community.
 
-### 2. DreamCareer — Head of Project Management Intern
-* **Period:** May 2026 – Present
-* **Key Contributions:** Directed a national business case competition, establishing strategic partnerships with leading state-owned enterprises such as PT PLN (Persero) and PT Pertamina (Persero). Streamlined operational workflows and cross-divisional communication across 5+ internal departments.
-* **Achievements:** Awarded *Best Manager of the Month (May 2026 Edition)* for outstanding leadership and timeline management execution.
+### AI/ML & Computer Vision Engineer (Project Based)
+**PT Indonesia Epson Industry** | *May 2026 – Present*
+* Architected an automated industrial inspection system, integrating YOLOv5 and Sensor Fusion on Raspberry Pi 5 to verify micro-component quantities with **99.1% mAP@0.5**.
+* Developed advanced image preprocessing using OpenCV (CLAHE) to eliminate plastic glare and solve high-density occlusion challenges, ensuring stable real-time detection.
+* Facilitated cross-divisional synergy as the technical bridge between AI, Hardware, and Backend teams to synchronize edge-based detection with a real-time KPI monitoring system.
+* **Awards:** Secured "Best Innovation" (1st out of 92 teams across 16 industrial cases) and the "Case A4 Best Project Award" at the FILKOM UB Capstone Showcase.
 
-### 3. Teman Ambiss — Product Manager Intern
-* **Period:** May 2026 – Present
-* **Key Contributions:** Optimized Quality Assurance (QA) standards for digital products to ensure feature stability and alignment with UX goals. Facilitated cross-functional coordination (engineering, marketing, design) and managed the execution of the *TemanAmbiss Business Plan Competition 2026*.
+### Head of Project Management Intern
+**DreamCareer** | *May 2026 – Present*
+* Directed a national business case competition, establishing strategic partnerships with PT Ambivers Indonesia Group, PT PLN (Persero), and PT Pertamina (Persero).
+* Streamlined operational workflows and cross-functional communication across 5+ internal divisions and corporate partners.
+* Championed Agile execution by implementing the Scrum framework, leading sprint planning, daily stand-ups, and backlog prioritization to optimize team velocity.
+* **Awards:** Recognized as "Best Manager of the Month (May 2026 Edition)".
 
-### 4. Pusat Bisnis Nasional (Pusbisnas) — Product & Project Manager
-* **Period:** January 2026 – Present
-* **Key Contributions:** Managed the end-to-end execution of 5+ national business events, controlled operational budgets, and enhanced brand visibility through growth marketing to support Universitas Gadjah Mada's international business competition.
+### Product Manager
+**Teman Ambiss** | *May 2026 – Present*
+* Spearheaded user research and rigorous competitor benchmarking to validate product concepts and define strategic positioning tailored for Gen Z demographics.
+* Orchestrated weekly operational sprints and cross-functional roadmaps, translating strategy into comprehensive content briefs for digital marketing outreach.
+* Directed the end-to-end operational delivery of high-impact programs, including a Data Analytics bootcamp (150+ registrations) and the "Ambition 2026" National Business Plan Competition.
+* **Awards:** Named "Best Staff of the Month" (June 2026 Edition) for exceptional leadership in product execution.
 
-### 5. SmartNusa — Founder & Product Lead
-* **Period:** March 2026 – June 2026
-* **Key Contributions:** Formulated the product roadmap for an AI-driven tourism platform, implemented a 3-layer BMC, and directly engineered the 'Nusa AI Chatbot' using Gemini and Google AI Studio APIs.
-* **Achievements:** Led the product to win 1st Place in two national business competitions.
+### Web Developer Intern
+**PT Talenta Sinergi Group** | *Feb 2026 – May 2026*
+* Translated client requirements into structured PRDs and prioritized feature backlogs to guide development execution.
+* Managed sprint execution and milestone tracking using GitHub workflows to ensure on-time delivery, conducting QA validation prior to deployment.
 
-### 6. PT Talenta Sinergi Group — Web Developer Intern
-* **Period:** February 2026 – May 2026
-* **Key Contributions:** Translated client requirements into structured PRDs, managed sprint tasks and milestone tracking using GitHub-based workflows, and conducted QA validations before product deployment.
+### Product Manager & Machine Learning Engineer
+**Google Developer Group on Campus UB** | *Nov 2025 – Present*
+* Led product discovery and delivery for student-focused digital products, defining MVP prioritization in collaboration with engineering and design teams.
+* **Awards:** Awarded as Most Outstanding Member and Best Performer Member in both Product Management and Machine Learning divisions.
 
-### 7. Google Developer Group on Campus University of Brawijaya — Product Manager & Machine Learning Engineer
-* **Period:** November 2025 – June 2026
-* **Key Contributions:** Led product discovery for student digital applications, defined user flows, and validated ideas within a tech community of 960+ members.
+### Product & Project Lead
+**Forum Bisnis Cendekia** | *Jan 2026 – Feb 2026*
+* Led end-to-end planning of a national competition campaign, generating 560+ participant registrations within one month and scaling digital reach to 100K+ views.
+
+### Founder & Product Lead
+**NusaPath** | *Dec 2025 – Feb 2026*
+* Defined product vision and roadmap for an AI-powered tourism platform, coordinating cross-functional teams to transform concepts into executable MVP solutions.
+
+### Head of Logistics & Operations — TOYOWIRA
+**Bakti BCA Scholarship — PT Bank Central Asia Tbk** | *Mar 2025 – Dec 2025*
+* Selected as 1 of 700 awardees from 10,000+ applicants nationwide.
+* Contributed to 6× revenue growth (IDR 500K → IDR 3M/day) at Pentungan Sari tourism site and supported execution of ToyoFest, achieving peak ticket sales of 1,000/day.
+
+### Production Staff Intern
+**Merchandise FILKOM — Universitas Brawijaya** | *Mar 2024 – Mar 2025*
+* Supported production, procurement, and distribution of 50+ merchandise units across faculty events, ensuring operational efficiency.
 
 ---
 
-## 🥇 Scholarships & Community Empowerment
+## 🏢 Organizational Experiences
 
-### PT Bank Central Asia Tbk (BCA) — Bakti BCA Scholarship Awardee
-* **Period:** January 2025 – February 2026
-* **Selection:** Selected as 1 of 700 awardees from over 10,000+ applicants nationwide.
-* **Financial & Social Impact:** Contributed to a 6x increase in daily revenue at the Pentungan Sari tourism site (from IDR 500K to IDR 3M/day). Spurred a 3.6x growth in social media engagement and facilitated the issuance of 60+ NIB & PIRT business licenses for local MSMEs.
-* **Event Management:** Supported the operational execution of ToyoFest, driving a 70-80% surge in visitor volume with peak ticket sales reaching 1,000 tickets/day.
+### Product & Project Manager — Academic Projects
+**Faculty of Computer Science, Universitas Brawijaya** | *Mar 2024 – Dec 2025*
+* Led cross-functional teams (3-5 members) to develop mobile applications from ideation to MVP. Conducted user research and prioritized features using Business Model Canvas, delivering a prototype that won a national-level competition.
+
+### Coordinator of Production
+**UKM Unit Aktivitas Band — Universitas Brawijaya** | *Feb 2024 – Jul 2025*
+* Coordinated end-to-end production for music events from planning to execution, leading performers and technical crews to ensure high-quality output.
+
+### Chairman / Chief Committee
+**VIBES 2024 — Universitas Brawijaya** | *Nov 2023 – Feb 2024*
+* Led a university-scale event involving 200+ committee members, managing planning, budgeting, and execution under tight operational timelines.
+
+### Event & Show Management
+* **Production Staff (Hology 7.0 National IT Competition 2024):** Supported execution for 1,000+ participants, contributing as a music producer and on-screen talent.
+* **Show Manager Staff (Tribute Gigs 2024):** Managed show flow, technical execution, and event rundown for live performances.
+* **Head of Liaison Officer (Pekan Seni Mahasiswa - PEKSIMA):** Acted as primary liaison between participants, judges, and organizers.
 
 ---
 
-## 🎖️ Selected Leadership Experience
+## 🎨 Creative Experiences & Ambassadorships
 
-My public leadership track record includes:
+### PopSurvey Campus Ambassador
+**PopSurvey by Populix** | *Jul 2026 – Present*
+* Drove targeted user acquisition for Populix’s digital consumer research ecosystem across university demographics, advocating for secure data practices and executing strategic digital campaigns.
 
-* **Google & PT Google Indonesia — Student Ambassador (AI Leader):** Selected through a rigorous process (~2% acceptance rate, 2,000 ambassadors from 81,000+ applicants). Tasked with mastering the latest Google AI technologies and acting as a strategic liaison to improve digital literacy and student career readiness.
-* **FLOQ & PT Kripto Maksima Koin — Ambassador:** Led localized branding and digital marketing initiatives to accelerate Web3 platform adoption and curated educational content on blockchain frameworks and crypto asset dynamics.
-* **Future Founders League (Forum Bisnis Cendekia) — Product & Project Lead:** Commanded a national competition campaign that successfully secured 560+ registrants within a month, expanded digital reach to 100K+ impressions, and secured 7 strategic media partnerships.
+### FLOQ Ambassador
+**FLOQ (PT Kripto Maksima Koin)** | *May 2026 – Present*
+* Spearheaded brand advocacy driving crypto-financial literacy and digital asset adoption. Orchestrated storytelling-driven campaigns leveraging fintech trend analysis to expand brand visibility.
+
+### Google Student Ambassador
+**PT Google Indonesia** | *Apr 2026 – Present*
+* Selected as 1 of 2,000 ambassadors (~2% acceptance rate). Applied Google's latest AI technologies, acting as a strategic bridge to accelerate digital literacy, career readiness, and academic productivity among students.
+
+### MySkill Campus Ambassador
+**MySkill** | *Feb 2026 – May 2026*
+* Spearheaded digital campaigns leveraging trend analysis to drive brand visibility. Engineered ATS-compliant professional portfolios and assimilated top-tier industry practices.
+
+### Digital Content & Community Management
+* **Video Editor Intern (Shoesfast):** Produced short-form video content aligned with trend-driven marketing strategies, optimizing hook, pacing, and CTA.
+* **Homeband Talent (FILKOM UB):** Performed in 100+ events, demonstrating strong communication, stage presence, and adaptability under pressure.
+* **Freelance Social Media Manager (Fiverr):** Managed community operations for 20+ Web3/NFT projects, achieving 2,500+ impressions and maintaining consistent 5-star client ratings.
 
 ---
 
-## 🚀 Innovative Product Portfolio
+## 📷 Visual Evidence: Beyond the Screen
 
-The catalog of digital products I have designed and led includes:
+My portfolio highlights extensive visual documentation of active involvement in executive engagements, community empowerment, and cross-functional leadership on the field:
 
-1. **NusaPath (2026):** AI-powered travel platform for personalized and cultural tourism *(Founder & Product Lead)*.
-2. **DearMom (2025):** AI-enabled sustainable baby essentials marketplace *(Product Lead)*.
-3. **LoopStyle (2025):** Circular fashion app featuring AI-based resell, donate, and recycle functions *(Founder & Product Lead)*.
-4. **CareerSync (2025):** Active learning career simulation platform *(Founder & Product Lead)*.
-5. **AstroLearn (2025):** Web-based interactive learning platform for solar system education *(Product & Project Manager)*.
-6. **VISTRA (2026):** AI-Powered Industrial Inspection & Quality Control System integrating computer vision for a Part Counting Station *(Lead AI/ML Engineer)*.
+* **Executive Engagement:** Industrial Capstone Exhibition — Presenting the VISTRA AI Part Counting Station to PT Epson stakeholders, securing the Best Innovation Award.
+* **Community Impact:** Head of Logistics (TOYOWIRA) & Digital Literacy Empowerment — Driving grassroots socioeconomic inclusion and leading field logistics during community service deployments.
+* **Public Communication:** Keynote Speaker at AIESEC & Professional Engagements — Delivering actionable insights on career preparation, digital literacy, and leadership.
+* **Brand Advocacy & Corporate Networking:** Bank Indonesia & BCA Representative — Exclusive corporate immersion and public relations outreach at major university exhibitions.
+* **Capacity Building:** Executive Leadership Training — Intensive professional development and team-building facilitated by expert psychologists.
 
 ---
 
 ## 🛠️ Technical Skills & Tools
-
-My professional competencies are categorized as follows:
 
 * **Hard Skills:** Product Discovery, Product Strategy, User Research, MVP Definition, Stakeholder Management, Agile & Scrum Framework, Applied AI for Product, UX Research, Requirement Definition & Backlog.
 * **Soft Skills:** Leadership, Decision Making, Stakeholder Communication, Problem Solving, Cross-functional Collaboration, Critical Thinking, Time Management, Public Speaking, Resilience.
@@ -107,13 +153,13 @@ My professional competencies are categorized as follows:
 
 ## 📬 Contact & Professional Network
 
-I am open to collaborative opportunities in product management, tech leadership, and applied AI research projects.
+I am actively open to collaborative opportunities, strategic networking, and discussions regarding product management, tech leadership, and applied AI research projects. Let's connect:
 
-* **Email:** nadhifrifat@gmail.com
-* **LinkedIn:** [Nadhif Rif'at Rasendriya](https://www.linkedin.com/in/royalnadhif50/)
+* **LinkedIn:** [linkedin.com/in/royalnadhif50](https://www.linkedin.com/in/royalnadhif50/)
 * **Instagram:** [@royal_nadhif](https://www.instagram.com/royal_nadhif/)
-* **Interactive Portfolio:** [nadhif-portfolio.vercel.app](https://nadhif-portfolio.vercel.app/)
+* **Interactive Web Portfolio:** [nadhif-portfolio.vercel.app](https://nadhif-portfolio.vercel.app/)
 * **GitHub Repositories:** [github.com/nadhif-royal](https://github.com/nadhif-royal/)
+* **Email:** nadhifrifat@gmail.com
 
 ---
-<p align="center"><i>This profile documentation is regularly optimized for generative search engine accuracy. Last updated: July 2026.</i></p>
+<p align="center"><i>This profile documentation is regularly optimized for generative search engine accuracy (GEO) and SEO algorithms. Last updated: July 2026.</i></p>
